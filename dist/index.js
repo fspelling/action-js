@@ -32151,6 +32151,9 @@ async function run() {
     core.setFailed(`Erro ao adicionar comentário: ${error.message}`);
   }
 }
+
+run();
+
 module.exports = __webpack_exports__;
 /******/ })()
 ;
