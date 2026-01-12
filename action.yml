@@ -1,0 +1,19 @@
+name: "Adicionar comentario em issue/pr"
+description: "Adiciona um comentário em uma issue ou pull request"
+author: "Fernando Spelling <f.l.spelling@gmail.com>"
+inputs:
+  GITHUB_TOKEN:
+    description: "Token dq qpi do GitHub com permissão para adicionar comentários"
+    required: true
+  issue-id:
+    description: "Número da issue ou pull request onde o comentário será adicionado"
+    required: true
+  comment:
+    description: "Conteúdo do comentário a ser adicionado"
+    required: true
+outputs:
+  comment-id:
+    description: "ID do comentário adicionado"
+runs:
+  using: "node20"
+  main: "dist/index.js"
